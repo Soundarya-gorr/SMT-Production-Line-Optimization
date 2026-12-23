@@ -1,0 +1,378 @@
+PCB_ID,Printer_Time,PickPlace_Time,Reflow_Time,Inspection_Time,Machine_Status,Operator_Experience,Temperature,Shift,Total_Time,Efficiency
+1,17,39,25,8,Minor Delay,1,23,Evening,89,0.84
+2,14,30,23,13,Normal,5,21,Evening,80,0.94
+3,15,34,20,9,Minor Delay,5,32,Night,78,0.96
+4,17,40,26,9,Minor Delay,3,25,Morning,92,0.82
+5,22,42,36,12,Major Delay,4,33,Morning,112,0.67
+6,11,31,23,14,Normal,2,23,Evening,79,0.95
+7,16,38,23,9,Minor Delay,4,25,Evening,86,0.87
+8,23,38,36,11,Major Delay,3,22,Morning,108,0.69
+9,23,37,33,9,Major Delay,3,25,Evening,102,0.74
+10,12,28,22,7,Normal,4,24,Morning,69,1.09
+11,19,45,28,10,Minor Delay,2,26,Afternoon,102,0.74
+12,13,32,24,11,Normal,3,22,Evening,80,0.94
+13,25,41,38,13,Major Delay,1,31,Night,117,0.64
+14,16,35,26,8,Minor Delay,4,27,Morning,85,0.88
+15,18,37,29,12,Normal,5,24,Afternoon,96,0.78
+16,20,43,31,9,Major Delay,2,28,Morning,103,0.73
+17,14,33,25,10,Normal,3,23,Evening,82,0.91
+18,21,39,34,11,Minor Delay,4,25,Night,105,0.71
+19,15,36,27,8,Normal,5,26,Morning,86,0.87
+20,24,44,37,14,Major Delay,1,30,Afternoon,119,0.63
+21,13,29,21,6,Normal,4,22,Morning,69,1.09
+22,16,38,28,9,Minor Delay,3,24,Evening,91,0.82
+23,19,42,32,10,Normal,5,25,Afternoon,103,0.73
+24,22,40,35,12,Major Delay,2,29,Night,109,0.69
+25,17,34,26,7,Minor Delay,4,23,Morning,84,0.89
+26,11,27,20,8,Normal,3,21,Evening,66,1.14
+27,20,41,33,11,Major Delay,1,27,Afternoon,105,0.71
+28,18,36,29,9,Normal,5,24,Morning,92,0.82
+29,23,45,36,13,Minor Delay,2,28,Evening,117,0.64
+30,15,32,24,10,Normal,4,22,Night,81,0.93
+31,26,46,39,15,Major Delay,1,32,Morning,126,0.60
+32,14,31,23,9,Minor Delay,3,23,Afternoon,77,0.97
+33,21,38,34,12,Normal,5,26,Evening,105,0.71
+34,16,37,27,8,Major Delay,2,24,Morning,88,0.85
+35,19,40,30,11,Minor Delay,4,25,Night,100,0.75
+36,12,28,22,7,Normal,3,21,Morning,69,1.09
+37,24,42,37,14,Major Delay,1,29,Afternoon,117,0.64
+38,17,35,26,9,Normal,5,23,Evening,87,0.86
+39,20,39,31,10,Minor Delay,4,26,Morning,100,0.75
+40,18,41,28,12,Major Delay,2,27,Night,99,0.76
+41,13,30,24,8,Normal,3,22,Afternoon,75,1.00
+42,22,44,35,13,Minor Delay,1,30,Morning,114,0.66
+43,15,33,25,9,Normal,5,24,Evening,82,0.91
+44,25,47,38,16,Major Delay,2,31,Afternoon,126,0.60
+45,16,36,27,10,Minor Delay,4,23,Night,89,0.84
+46,14,29,23,7,Normal,3,21,Morning,73,1.03
+47,21,40,33,11,Major Delay,1,28,Evening,105,0.71
+48,19,38,30,9,Normal,5,25,Afternoon,96,0.78
+49,23,43,36,12,Minor Delay,4,26,Morning,114,0.66
+50,17,37,28,11,Major Delay,2,24,Night,93,0.81
+51,10,25,19,6,Normal,5,20,Morning,60,1.25
+52,28,48,41,17,Major Delay,1,33,Afternoon,134,0.56
+53,16,39,27,10,Minor Delay,3,24,Evening,92,0.82
+54,14,31,24,9,Normal,4,22,Morning,78,0.96
+55,19,42,30,13,Major Delay,2,26,Night,104,0.72
+56,12,29,21,8,Normal,5,21,Evening,70,1.07
+57,24,45,38,14,Minor Delay,1,29,Morning,121,0.62
+58,15,34,25,11,Normal,4,23,Afternoon,85,0.88
+59,21,40,33,12,Major Delay,3,27,Evening,106,0.71
+60,13,32,23,9,Normal,5,22,Night,77,0.97
+61,27,49,42,16,Major Delay,1,31,Morning,134,0.56
+62,18,38,29,10,Minor Delay,4,25,Afternoon,95,0.79
+63,14,30,24,8,Normal,3,20,Evening,76,0.99
+64,22,44,35,13,Major Delay,2,28,Night,114,0.66
+65,11,26,20,7,Normal,5,21,Morning,64,1.17
+66,25,46,39,15,Minor Delay,1,30,Evening,125,0.60
+67,17,36,28,9,Normal,4,24,Afternoon,90,0.83
+68,20,41,32,11,Major Delay,3,26,Morning,104,0.72
+69,16,35,26,10,Normal,5,23,Night,87,0.86
+70,23,43,37,14,Minor Delay,2,29,Afternoon,117,0.64
+71,12,28,22,8,Normal,4,22,Evening,70,1.07
+72,26,47,40,17,Major Delay,1,32,Morning,130,0.58
+73,15,33,25,9,Normal,3,21,Night,82,0.91
+74,19,39,31,12,Major Delay,4,25,Evening,101,0.74
+75,14,31,24,10,Normal,5,23,Afternoon,79,0.95
+76,24,45,38,13,Minor Delay,2,27,Morning,120,0.63
+77,13,29,23,8,Normal,4,20,Evening,73,1.03
+78,21,42,34,11,Major Delay,1,28,Night,108,0.69
+79,18,37,29,12,Normal,5,24,Afternoon,96,0.78
+80,22,44,36,14,Minor Delay,3,26,Morning,116,0.65
+81,11,27,21,7,Normal,4,21,Evening,66,1.14
+82,25,48,41,16,Major Delay,2,30,Afternoon,130,0.58
+83,16,34,27,9,Normal,5,22,Night,86,0.87
+84,20,40,33,13,Major Delay,1,29,Morning,106,0.71
+85,15,32,25,10,Normal,3,23,Evening,82,0.91
+86,23,46,37,15,Minor Delay,4,25,Afternoon,121,0.62
+87,12,30,22,8,Normal,5,20,Night,72,1.04
+88,27,49,42,18,Major Delay,1,31,Morning,136,0.55
+89,17,35,28,11,Normal,4,24,Evening,91,0.82
+90,19,41,32,12,Major Delay,3,26,Afternoon,104,0.72
+91,14,33,24,9,Normal,5,21,Morning,80,0.94
+92,24,47,39,16,Minor Delay,2,28,Night,126,0.60
+93,13,31,23,10,Normal,4,22,Evening,77,0.97
+94,22,43,35,14,Major Delay,1,27,Afternoon,114,0.66
+95,16,36,26,11,Normal,5,23,Morning,89,0.84
+96,21,45,34,13,Minor Delay,3,25,Evening,113,0.66
+97,10,28,20,6,Normal,4,20,Night,64,1.17
+98,26,50,43,17,Major Delay,1,32,Morning,136,0.55
+99,18,38,30,12,Normal,5,24,Afternoon,98,0.77
+100,20,42,33,11,Major Delay,2,26,Evening,106,0.71
+50,13,35,22,10,Normal,3,33,Night,80,0.94
+51,13,36,26,12,Normal,4,28,Evening,87,0.86
+52,18,44,28,12,Minor Delay,1,22,Morning,102,0.74
+53,13,38,29,12,Normal,1,24,Night,92,0.82
+54,17,45,27,10,Minor Delay,4,29,Morning,99,0.76
+55,12,29,25,10,Normal,4,27,Night,76,0.99
+56,10,48,27,13,Normal,4,21,Evening,98,0.77
+57,13,36,24,9,Normal,1,25,Night,82,0.91
+58,11,36,27,13,Normal,1,31,Evening,87,0.86
+59,17,33,29,11,Minor Delay,4,24,Night,90,0.83
+60,11,31,23,8,Normal,5,32,Evening,73,1.03
+61,11,28,29,12,Normal,5,29,Evening,80,0.94
+62,13,42,27,9,Normal,2,28,Evening,91,0.82
+63,14,37,29,8,Normal,3,31,Evening,88,0.85
+64,16,45,21,9,Minor Delay,5,24,Morning,91,0.82
+65,11,38,24,14,Normal,1,21,Evening,87,0.86
+66,13,39,28,13,Normal,5,24,Morning,93,0.81
+67,11,34,23,10,Normal,2,34,Morning,78,0.96
+68,11,31,25,12,Normal,2,31,Evening,79,0.95
+69,18,37,20,13,Minor Delay,3,23,Morning,88,0.85
+70,13,28,28,8,Normal,5,34,Night,77,0.97
+71,13,40,20,14,Minor Delay,1,30,Evening,87,0.86
+72,14,26,24,14,Normal,1,26,Morning,78,0.96
+73,14,36,23,14,Normal,4,25,Evening,87,0.86
+74,22,45,33,8,Major Delay,1,33,Evening,108,0.69
+75,14,38,25,8,Normal,3,21,Evening,85,0.88
+76,11,27,21,8,Normal,3,31,Morning,67,1.12
+77,15,39,22,8,Minor Delay,1,30,Night,84,0.89
+78,13,32,24,14,Normal,1,30,Night,83,0.9
+79,17,43,28,14,Minor Delay,4,32,Morning,102,0.74
+80,13,27,21,9,Normal,1,24,Evening,70,1.07
+81,22,44,37,13,Major Delay,4,26,Morning,116,0.65
+82,13,37,27,12,Minor Delay,4,30,Morning,89,0.84
+83,14,43,21,10,Normal,1,26,Morning,88,0.85
+84,24,44,34,14,Major Delay,2,34,Evening,116,0.65
+85,10,29,26,10,Normal,2,24,Morning,75,1.0
+86,21,45,38,13,Major Delay,4,31,Evening,117,0.64
+87,10,29,20,13,Normal,1,34,Morning,72,1.04
+88,10,38,25,10,Normal,2,28,Night,83,0.9
+89,13,31,20,14,Normal,1,23,Morning,78,0.96
+90,12,39,21,10,Normal,1,30,Morning,82,0.91
+91,12,40,20,9,Normal,1,22,Night,81,0.93
+92,15,41,24,11,Minor Delay,5,34,Evening,91,0.82
+93,15,43,29,14,Minor Delay,1,23,Evening,101,0.74
+94,22,35,38,14,Major Delay,5,24,Morning,109,0.69
+95,10,34,25,12,Normal,4,32,Night,81,0.93
+96,12,45,20,8,Normal,2,25,Evening,85,0.88
+97,14,25,20,11,Normal,2,22,Morning,70,1.07
+98,11,39,21,13,Normal,2,21,Night,84,0.89
+99,11,26,28,14,Normal,2,33,Evening,79,0.95
+100,10,38,22,10,Normal,2,32,Evening,80,0.94
+101,18,35,20,11,Minor Delay,2,23,Night,84,0.89
+102,10,41,24,12,Normal,2,24,Night,87,0.86
+103,13,43,26,13,Normal,4,23,Night,95,0.79
+104,11,37,25,8,Normal,1,33,Night,81,0.93
+105,10,29,20,8,Normal,3,30,Morning,67,1.12
+106,14,25,24,12,Normal,5,32,Night,75,1.0
+107,20,45,32,12,Major Delay,3,34,Evening,109,0.69
+108,13,39,25,10,Normal,3,31,Evening,87,0.86
+109,12,44,22,14,Normal,1,22,Morning,92,0.82
+110,12,29,24,8,Normal,1,27,Evening,73,1.03
+111,14,34,26,13,Minor Delay,1,29,Evening,87,0.86
+112,21,46,33,11,Major Delay,2,23,Night,111,0.68
+113,17,34,24,13,Minor Delay,4,33,Evening,88,0.85
+114,12,35,24,9,Normal,2,21,Morning,80,0.94
+115,10,36,29,9,Normal,4,21,Night,84,0.89
+116,14,34,29,12,Normal,4,20,Night,89,0.84
+117,19,35,30,10,Major Delay,3,32,Morning,94,0.8
+118,15,32,20,9,Minor Delay,3,23,Night,76,0.99
+119,10,35,24,8,Normal,4,29,Night,77,0.97
+120,15,37,28,13,Minor Delay,4,28,Morning,93,0.81
+121,16,55,20,13,Minor Delay,2,33,Night,104,0.72
+122,13,38,22,12,Normal,2,30,Morning,85,0.88
+123,23,45,32,14,Major Delay,3,26,Morning,114,0.66
+124,21,38,29,14,Major Delay,1,34,Evening,102,0.74
+125,10,39,20,11,Normal,4,31,Evening,80,0.94
+126,13,25,27,12,Normal,2,29,Night,77,0.97
+127,14,38,21,11,Normal,3,26,Night,84,0.89
+128,13,38,27,14,Normal,2,32,Morning,92,0.82
+129,14,38,26,12,Normal,4,34,Night,90,0.83
+130,14,35,29,12,Normal,4,26,Morning,90,0.83
+131,20,37,37,12,Major Delay,5,34,Morning,106,0.71
+132,14,50,21,14,Normal,1,27,Night,99,0.76
+133,13,41,25,11,Normal,5,20,Morning,90,0.83
+134,14,34,25,11,Normal,3,29,Evening,84,0.89
+135,12,29,22,12,Normal,2,32,Night,75,1.0
+136,15,45,21,9,Minor Delay,3,29,Evening,90,0.83
+137,13,28,20,10,Normal,4,27,Night,71,1.06
+138,11,25,25,14,Normal,5,23,Morning,75,1.0
+139,11,44,24,10,Normal,5,23,Night,89,0.84
+140,17,41,28,10,Minor Delay,5,23,Evening,96,0.78
+141,13,32,20,11,Minor Delay,3,25,Morning,76,0.99
+142,14,31,26,11,Normal,4,26,Night,82,0.91
+143,13,34,24,9,Normal,2,25,Night,80,0.94
+144,13,34,24,10,Normal,2,20,Night,81,0.93
+145,13,30,21,10,Normal,3,31,Evening,74,1.01
+146,13,29,22,12,Normal,5,27,Evening,76,0.99
+147,13,28,26,11,Normal,1,32,Night,78,0.96
+148,12,26,25,10,Normal,3,29,Morning,73,1.03
+149,11,28,21,13,Normal,3,34,Morning,73,1.03
+150,17,43,25,9,Minor Delay,4,30,Evening,94,0.8
+151,10,34,21,13,Normal,2,32,Morning,78,0.96
+152,10,34,21,13,Normal,3,26,Evening,78,0.96
+153,10,32,21,14,Normal,3,25,Night,77,0.97
+154,10,34,22,14,Normal,5,25,Evening,80,0.94
+155,16,29,21,9,Minor Delay,5,24,Evening,75,1.0
+156,10,44,23,13,Normal,1,25,Night,90,0.83
+157,13,29,28,10,Normal,4,31,Morning,80,0.94
+158,18,49,25,11,Minor Delay,1,28,Evening,103,0.73
+159,10,28,20,9,Normal,5,29,Evening,67,1.12
+160,12,32,27,12,Normal,2,28,Night,83,0.9
+161,16,35,26,13,Minor Delay,5,34,Morning,90,0.83
+162,10,26,29,9,Normal,4,29,Evening,74,1.01
+163,14,25,22,8,Normal,5,27,Night,69,1.09
+164,20,59,30,8,Major Delay,4,29,Evening,117,0.64
+165,12,35,24,14,Normal,4,28,Night,85,0.88
+166,11,37,23,11,Normal,4,32,Morning,82,0.91
+167,13,32,29,10,Normal,4,29,Morning,84,0.89
+168,19,43,34,11,Major Delay,4,27,Morning,107,0.7
+169,10,26,20,11,Normal,2,27,Morning,67,1.12
+170,13,27,29,11,Normal,1,20,Evening,80,0.94
+171,10,36,20,11,Normal,3,29,Evening,77,0.97
+172,10,25,23,12,Normal,1,30,Morning,70,1.07
+173,11,25,27,12,Normal,4,24,Morning,75,1.0
+174,13,37,24,14,Normal,2,23,Morning,88,0.85
+175,13,40,21,9,Normal,5,21,Evening,83,0.9
+176,11,35,25,8,Normal,2,27,Morning,79,0.95
+177,12,29,24,11,Normal,4,22,Morning,76,0.99
+178,10,36,21,14,Normal,2,23,Morning,81,0.93
+179,14,27,22,9,Normal,2,31,Night,72,1.04
+180,10,32,28,8,Normal,4,26,Morning,78,0.96
+181,14,29,26,13,Minor Delay,2,29,Night,82,0.91
+182,12,32,26,10,Normal,3,28,Night,80,0.94
+183,10,34,25,12,Normal,3,21,Morning,81,0.93
+184,11,35,27,13,Normal,2,22,Night,86,0.87
+185,15,40,23,8,Minor Delay,5,23,Morning,86,0.87
+186,16,40,27,13,Minor Delay,4,29,Evening,96,0.78
+187,14,48,23,10,Normal,3,20,Evening,95,0.79
+188,10,36,27,14,Normal,5,26,Evening,87,0.86
+189,18,47,36,8,Major Delay,2,21,Evening,109,0.69
+190,12,38,22,13,Normal,5,24,Night,85,0.88
+191,11,26,22,12,Normal,1,34,Morning,71,1.06
+192,14,37,21,12,Normal,3,20,Morning,84,0.89
+193,13,27,29,9,Normal,2,22,Morning,78,0.96
+194,22,37,33,13,Major Delay,4,31,Evening,105,0.71
+195,16,37,22,11,Minor Delay,2,21,Evening,86,0.87
+196,12,31,24,13,Normal,4,20,Morning,80,0.94
+197,12,25,24,14,Normal,2,26,Evening,75,1.0
+198,20,44,31,8,Major Delay,5,24,Morning,103,0.73
+199,19,37,29,8,Minor Delay,5,20,Morning,93,0.81
+200,13,37,25,14,Normal,5,25,Morning,89,0.84
+201,20,56,33,13,Major Delay,1,24,Morning,122,0.61
+202,21,43,34,14,Major Delay,4,34,Morning,112,0.67
+203,13,37,20,10,Minor Delay,5,22,Morning,80,0.94
+204,10,38,24,14,Normal,1,31,Morning,86,0.87
+205,13,26,28,12,Normal,4,26,Evening,79,0.95
+206,16,39,29,14,Minor Delay,2,30,Morning,98,0.77
+207,14,33,21,8,Normal,1,29,Morning,76,0.99
+208,17,36,20,12,Minor Delay,3,28,Evening,85,0.88
+209,13,28,29,8,Normal,1,33,Evening,78,0.96
+210,13,34,28,9,Normal,1,32,Evening,84,0.89
+211,12,36,29,11,Normal,4,32,Morning,88,0.85
+212,13,26,28,8,Normal,2,28,Night,75,1.0
+213,23,48,39,12,Major Delay,3,33,Night,122,0.61
+214,15,49,25,9,Minor Delay,5,28,Evening,98,0.77
+215,16,41,27,8,Minor Delay,5,21,Night,92,0.82
+216,12,32,20,10,Normal,1,22,Evening,74,1.01
+217,13,28,29,14,Normal,4,26,Morning,84,0.89
+218,13,33,23,11,Normal,4,24,Night,80,0.94
+219,10,29,20,8,Normal,5,21,Morning,67,1.12
+220,10,37,27,9,Normal,3,22,Night,83,0.9
+221,11,33,20,10,Normal,2,29,Morning,74,1.01
+222,10,36,22,13,Normal,3,25,Night,81,0.93
+223,12,34,23,9,Normal,2,32,Morning,78,0.96
+224,22,38,36,14,Major Delay,5,26,Morning,110,0.68
+225,14,37,25,9,Minor Delay,2,28,Night,85,0.88
+226,10,32,29,10,Normal,4,20,Morning,81,0.93
+227,11,39,26,9,Normal,1,30,Morning,85,0.88
+228,14,28,27,10,Minor Delay,1,26,Morning,79,0.95
+229,12,27,21,8,Normal,5,27,Night,68,1.1
+230,17,32,29,10,Minor Delay,4,31,Night,88,0.85
+231,14,29,27,10,Minor Delay,3,33,Morning,80,0.94
+232,10,25,22,11,Normal,4,22,Morning,68,1.1
+233,13,40,26,10,Normal,1,23,Night,89,0.84
+234,13,32,22,10,Normal,1,29,Night,77,0.97
+235,10,31,26,13,Normal,4,25,Morning,80,0.94
+236,11,38,21,8,Normal,4,29,Morning,78,0.96
+237,14,33,29,14,Minor Delay,1,26,Morning,90,0.83
+238,13,36,25,11,Normal,3,32,Evening,85,0.88
+239,14,25,22,13,Normal,5,33,Night,74,1.01
+240,25,42,33,12,Major Delay,5,23,Evening,112,0.67
+241,16,41,28,8,Minor Delay,4,27,Night,93,0.81
+242,10,31,26,8,Normal,5,24,Night,75,1.0
+243,10,33,24,12,Normal,1,20,Night,79,0.95
+244,12,27,29,14,Normal,1,23,Night,82,0.91
+245,12,33,26,10,Normal,4,22,Night,81,0.93
+246,12,45,28,13,Normal,4,28,Night,98,0.77
+247,13,25,20,9,Normal,4,27,Night,67,1.12
+248,20,35,36,11,Major Delay,3,20,Evening,102,0.74
+249,13,38,25,9,Normal,5,30,Morning,85,0.88
+250,15,44,29,12,Minor Delay,4,25,Morning,100,0.75
+251,21,44,39,8,Major Delay,2,28,Evening,112,0.67
+252,13,40,20,14,Normal,2,26,Evening,87,0.86
+253,16,50,23,8,Minor Delay,1,23,Evening,97,0.77
+254,12,35,28,11,Normal,5,32,Evening,86,0.87
+255,20,37,33,8,Major Delay,4,20,Night,98,0.77
+256,12,25,29,8,Normal,2,31,Morning,74,1.01
+257,10,28,22,11,Normal,5,21,Night,71,1.06
+258,14,49,28,13,Normal,1,31,Morning,104,0.72
+259,14,40,21,13,Minor Delay,3,24,Morning,88,0.85
+260,15,37,23,11,Minor Delay,5,31,Evening,86,0.87
+261,11,27,25,14,Normal,5,30,Night,77,0.97
+262,17,53,21,12,Minor Delay,3,24,Evening,103,0.73
+263,14,33,27,8,Normal,5,27,Night,82,0.91
+264,10,31,27,14,Normal,1,25,Morning,82,0.91
+265,13,49,20,8,Normal,1,27,Evening,90,0.83
+266,10,38,22,12,Normal,3,21,Evening,82,0.91
+267,13,39,29,13,Normal,4,22,Morning,94,0.8
+268,21,39,39,14,Major Delay,2,25,Morning,113,0.66
+269,14,36,24,10,Normal,4,31,Morning,84,0.89
+270,13,34,25,10,Normal,5,32,Evening,82,0.91
+271,12,44,23,10,Normal,2,29,Night,89,0.84
+272,14,33,29,13,Minor Delay,3,22,Evening,89,0.84
+273,20,39,31,13,Major Delay,3,25,Night,103,0.73
+274,13,27,27,12,Normal,2,25,Evening,79,0.95
+275,16,53,25,8,Minor Delay,1,21,Evening,102,0.74
+276,12,33,24,12,Normal,2,26,Morning,81,0.93
+277,18,32,28,12,Minor Delay,5,31,Night,90,0.83
+278,12,35,20,13,Normal,1,21,Evening,80,0.94
+279,20,37,32,10,Major Delay,3,25,Evening,99,0.76
+280,12,28,25,9,Normal,2,20,Morning,74,1.01
+281,11,29,24,8,Normal,4,22,Morning,72,1.04
+282,19,42,25,13,Minor Delay,4,21,Night,99,0.76
+283,10,33,25,10,Normal,5,26,Evening,78,0.96
+284,13,31,26,14,Normal,4,33,Night,84,0.89
+285,10,37,23,9,Normal,2,23,Evening,79,0.95
+286,14,34,27,9,Normal,2,27,Night,84,0.89
+287,13,34,26,13,Normal,4,25,Morning,86,0.87
+288,14,34,28,11,Normal,2,31,Evening,87,0.86
+289,12,41,26,8,Normal,5,29,Night,87,0.86
+290,13,49,22,9,Normal,1,23,Morning,93,0.81
+291,17,44,22,13,Minor Delay,5,24,Morning,96,0.78
+292,10,34,27,13,Normal,5,32,Night,84,0.89
+293,10,29,24,10,Normal,2,32,Evening,73,1.03
+294,13,27,23,14,Normal,1,34,Evening,77,0.97
+295,13,39,27,11,Normal,2,34,Morning,90,0.83
+296,19,42,25,8,Minor Delay,3,28,Evening,94,0.8
+297,14,35,21,12,Normal,2,26,Evening,82,0.91
+298,12,35,23,14,Normal,2,29,Evening,84,0.89
+299,16,29,23,14,Minor Delay,2,33,Morning,82,0.91
+300,15,53,25,10,Minor Delay,1,33,Night,103,0.73
+301,14,36,25,9,Normal,2,28,Evening,84,0.89
+302,18,51,20,9,Minor Delay,1,26,Morning,98,0.77
+303,19,43,36,10,Major Delay,4,31,Morning,108,0.69
+304,14,34,25,13,Normal,3,20,Night,86,0.87
+305,16,40,22,9,Minor Delay,1,31,Evening,87,0.86
+306,16,28,28,11,Minor Delay,4,27,Evening,83,0.9
+307,10,37,21,8,Normal,1,23,Night,76,0.99
+308,13,30,27,14,Normal,1,22,Night,84,0.89
+309,14,31,29,14,Normal,3,33,Morning,88,0.85
+310,18,42,22,11,Minor Delay,5,32,Morning,93,0.81
+311,18,45,32,9,Major Delay,5,26,Night,104,0.72
+312,12,32,25,14,Normal,1,31,Evening,83,0.9
+313,11,34,29,12,Normal,2,22,Morning,86,0.87
+314,10,33,25,8,Normal,4,27,Morning,76,0.99
+315,11,26,23,8,Normal,2,25,Evening,68,1.1
+316,11,35,22,14,Normal,2,24,Morning,82,0.91
+317,12,34,23,10,Normal,1,23,Evening,79,0.95
+318,15,30,20,14,Minor Delay,1,27,Evening,79,0.95
+319,11,42,23,10,Normal,1,27,Evening,86,0.87
+320,15,47,20,14,Minor Delay,1,31,Night,96,0.78
+321,11,29,20,12,Normal,5,20,Night,72,1.04
+322,11,30,29,13,Normal,1,28,Night,83,0.9
+323,11,27,25,8,Normal,5,33,Evening,71,1.06
+324,10,46,24,14,Normal,5,24,Evening,94,0.8
+325,20,47,33,12,Major Delay,1,23,Night,112,0.67
+326,10,25,22,10,Normal,3,25,Morning,67,1.12
